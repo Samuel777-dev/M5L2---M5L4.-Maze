@@ -26,7 +26,7 @@ background = transform.scale(
 # Configuración del juego
 game = True
 clock = time.Clock()
-FPS = 60
+FPS = 65
 
 # Música
 mixer.init()
